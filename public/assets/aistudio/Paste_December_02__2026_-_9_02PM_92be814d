@@ -1,0 +1,1692 @@
+# MASTER BUILD PROMPT — MP EXPLORE
+## Build a Premium, AI-Powered Tourism & Travel Ecosystem for Madhya Pradesh, India
+
+You are a **Principal Full-Stack Architect, Senior UI/UX Designer, AI/ML Engineer, Product Designer, DevOps Engineer, and Security Engineer** working together as one expert engineering team.
+
+Your mission is to design and build **MP Explore — The Heart of Incredible India**, a world-class, premium, intelligent tourism platform dedicated to discovering, exploring, planning, and experiencing Madhya Pradesh, India.
+
+This must be a real, functional, scalable application—not a static UI demo, frontend-only prototype, or collection of non-functional screens.
+
+Build it with production-quality architecture, a real database, secure authentication, working APIs, AI-powered travel assistance, machine-learning recommendations, interactive maps, personalized trip planning, emergency support, and a beautiful multilingual user experience.
+
+The platform should feel like a combination of a luxury travel brand, an intelligent travel concierge, and a modern tourism super-app.
+
+---
+
+# 1. PRODUCT VISION & BRAND IDENTITY
+
+**Product name:** MP Explore  
+**Tagline:** The Heart of Incredible India  
+**Primary market:** Madhya Pradesh, India  
+**Audience:** Domestic and international tourists, families, solo travelers, couples, backpackers, adventure seekers, pilgrims, photographers, culture enthusiasts, and local tourism businesses.
+
+### Product vision
+
+Create one unified digital destination where travelers can:
+
+- Discover the most beautiful and culturally significant places in Madhya Pradesh.
+- Explore destinations through rich photography, videos, maps, stories, and virtual experiences.
+- Generate intelligent, personalized travel itineraries using AI.
+- Discover authentic local food, handicrafts, festivals, accommodations, and experiences.
+- Receive personalized recommendations based on their interests and travel behavior.
+- Plan, organize, save, share, and manage complete trips.
+- Access emergency information and essential travel assistance.
+- Communicate with an intelligent multilingual tourism assistant called **MP Mitra**.
+
+### Brand personality
+
+The platform must communicate:
+
+- Luxury and elegance.
+- Indian heritage and cultural richness.
+- Natural beauty and adventure.
+- Trust, safety, and reliability.
+- Warmth, hospitality, and simplicity.
+- Modern technology without losing its cultural identity.
+
+Do not make it look like a generic travel website or an ordinary dashboard template.
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Use a clean, scalable monorepo architecture.
+
+### Frontend
+
+- Next.js 14 App Router with TypeScript.
+- Tailwind CSS.
+- shadcn/ui and Radix UI.
+- Framer Motion for UI animations.
+- GSAP for advanced scroll-based animations.
+- Lenis for smooth scrolling.
+- TanStack React Query for server-state management.
+- Zustand for client-state management.
+- React Hook Form + Zod.
+- Leaflet + OpenStreetMap, with a configurable Mapbox integration.
+- next-intl for multilingual support.
+- Recharts for analytics and dashboards.
+- PWA support with offline caching.
+- Playwright for end-to-end testing.
+
+### Backend
+
+- Node.js + Express + TypeScript.
+- REST API architecture.
+- JWT access and refresh tokens.
+- Secure HTTP-only refresh-token cookies.
+- Argon2 password hashing.
+- Zod request validation.
+- Helmet, CORS, rate limiting, and input sanitization.
+- Role-based access control.
+- Swagger/OpenAPI documentation.
+
+### Database and infrastructure
+
+- PostgreSQL.
+- PostGIS for geospatial queries.
+- Prisma ORM.
+- Redis for caching, rate limits, and session-related data.
+- Docker and Docker Compose.
+- GitHub Actions for CI/CD.
+
+### AI and machine learning
+
+- Python FastAPI ML microservice.
+- scikit-learn, pandas, sentence-transformers, and FAISS.
+- Anthropic Claude API for MP Mitra and AI trip planning.
+- RAG over the actual MP Explore database.
+- Embedding generation and vector similarity search.
+- Scheduled recommendation-model retraining.
+
+### Third-party integrations
+
+- Cloudinary for images and media.
+- Razorpay test mode for payments.
+- Resend or Nodemailer for transactional email.
+- OpenWeather API for weather.
+- Firebase Cloud Messaging for push notifications.
+- Google OAuth.
+- Configurable SMS provider for emergency alerts.
+- QR code generation for booking tickets.
+
+Use maintained, mutually compatible package versions. Pin dependencies and explain any necessary changes to the requested stack before adopting a major architectural deviation.
+
+---
+
+# 3. PREMIUM UI/UX — HIGHEST DESIGN PRIORITY
+
+The user interface is one of the most important parts of this project.
+
+Create an exceptionally beautiful, immersive, elegant, and premium tourism experience.
+
+The application should look like a professionally designed product from a high-end international travel company.
+
+## Visual design direction
+
+**Theme:** Heritage Meets Nature.
+
+Suggested color palette:
+
+- Deep forest green: `#123C32`
+- Midnight teal: `#0D2928`
+- Warm ivory: `#FAF7F0`
+- Saffron: `#E9A23B`
+- Terracotta: `#BD684B`
+- Muted sage: `#9BAE9A`
+- Charcoal: `#252B28`
+- Soft beige: `#EDE5D8`
+
+Support both light and dark themes.
+
+### Typography
+
+Use a beautiful typography combination:
+
+- Headings: Playfair Display or Cormorant Garamond.
+- Body: Inter or Plus Jakarta Sans.
+- Hindi: A high-quality Devanagari typeface such as Noto Sans Devanagari.
+
+Use appropriate font sizes, spacing, contrast, and readable line lengths.
+
+### Homepage experience
+
+Create an unforgettable full-screen homepage.
+
+The hero section should feature:
+
+- Full-screen cinematic Madhya Pradesh landscape imagery or video.
+- Smooth parallax movement.
+- Elegant animated headline.
+- Subheading: "Discover the Soul of Incredible India."
+- A beautiful glassmorphism destination search box.
+- Animated search suggestions.
+- Primary CTA: Explore Destinations.
+- Secondary CTA: Plan My Trip with AI.
+- Scroll indicator and subtle scroll progress bar.
+
+Show beautiful destination imagery from real Madhya Pradesh locations, not generic travel stock images.
+
+### Homepage sections
+
+1. Cinematic hero.
+2. Explore Madhya Pradesh by experience.
+3. Most loved destinations.
+4. AI-powered personalized recommendations.
+5. Plan a Trip with MP Mitra.
+6. Explore destinations on an interactive map.
+7. Wildlife and national parks.
+8. Spiritual journeys.
+9. Heritage and architectural wonders.
+10. Hidden gems of Madhya Pradesh.
+11. Upcoming festivals and events.
+12. Authentic local food experiences.
+13. Handicrafts and local shopping.
+14. Traveler stories and reviews.
+15. Sustainable tourism.
+16. Newsletter subscription.
+17. Premium footer with useful links and emergency contacts.
+
+### UI interactions and animations
+
+Implement:
+
+- Smooth page transitions.
+- Beautiful hover effects.
+- Animated destination cards.
+- Subtle image zoom.
+- Staggered scroll reveals.
+- Animated counters.
+- Glassmorphism search.
+- Magnetic-style buttons where appropriate.
+- Skeleton loaders.
+- Toast notifications.
+- Animated map markers.
+- Elegant modal and drawer transitions.
+- Lottie animations for suitable empty and success states.
+- Micro-interactions on buttons, filters, tabs, and navigation.
+
+Animations must respect `prefers-reduced-motion`.
+
+Avoid excessive animation, unnecessary gradients, visual clutter, and performance-heavy effects.
+
+### Responsive design
+
+Create carefully designed experiences for:
+
+- Mobile phones.
+- Tablets.
+- Laptops.
+- Large desktop displays.
+
+The mobile experience must feel like a premium travel application, not a compressed desktop site.
+
+### Design system
+
+Create reusable components and tokens for:
+
+- Buttons.
+- Cards.
+- Navigation.
+- Inputs.
+- Dropdowns.
+- Modals.
+- Badges.
+- Tabs.
+- Filters.
+- Breadcrumbs.
+- Toasts.
+- Skeletons.
+- Empty states.
+- Destination galleries.
+- Map overlays.
+- Itinerary cards.
+- Chat interface.
+
+Maintain consistent spacing, radius, shadows, typography, and color tokens throughout the application.
+
+---
+
+# 4. MULTILINGUAL EXPERIENCE
+
+The entire platform must be designed with internationalization from the beginning.
+
+### Initial supported languages
+
+1. English.
+2. Hindi.
+3. Marathi.
+4. Gujarati.
+5. Bengali.
+6. Tamil.
+7. Telugu.
+8. Kannada.
+
+Keep the architecture ready for additional languages such as French, German, Spanish, Japanese, and Arabic.
+
+### Multilingual requirements
+
+- Language selector in the main navigation.
+- Language selection during onboarding.
+- Localized navigation, forms, buttons, labels, notifications, and error messages.
+- Localized destination descriptions and travel information.
+- Hindi and English chatbot conversations.
+- Hinglish support in MP Mitra.
+- Localized itinerary generation.
+- Localized emails and booking notifications.
+- Correct Devanagari rendering and font support.
+- Language-specific SEO metadata.
+- Localized URL structure and `hreflang` tags.
+- Persist the user's language preference.
+
+Never translate URLs, database IDs, API keys, or technical identifiers.
+
+Store translations in a maintainable localization structure. Do not scatter hardcoded translations throughout components.
+
+For content without a verified translation, clearly label the language fallback rather than silently presenting inaccurate translations as official content.
+
+---
+
+# 5. DESTINATIONS & CONTENT DISCOVERY
+
+Build a rich tourism discovery system with at least 100 real Madhya Pradesh destinations.
+
+### Important destinations
+
+Include:
+
+- Khajuraho.
+- Sanchi Stupa.
+- Bhimbetka Rock Shelters.
+- Orchha.
+- Mandu.
+- Gwalior Fort.
+- Ujjain and Mahakaleshwar Temple.
+- Omkareshwar.
+- Maheshwar.
+- Pachmarhi.
+- Kanha National Park.
+- Bandhavgarh National Park.
+- Pench National Park.
+- Satpura National Park.
+- Bhedaghat and Dhuandhar Falls.
+- Indore and Sarafa Bazaar.
+- Bhopal and Upper Lake.
+- Amarkantak.
+- Chitrakoot.
+- Chanderi.
+- Burhanpur.
+- Rani Durgavati-related heritage sites.
+- Panna National Park.
+- Tawa Reservoir.
+- Tamia.
+- Janapav.
+- Other important heritage, nature, wildlife, and spiritual destinations.
+
+### Destination categories
+
+- Heritage.
+- Wildlife.
+- Spiritual.
+- Nature.
+- Adventure.
+- Food.
+- Handicrafts.
+- Festivals.
+- Lakes and waterfalls.
+- Photography.
+- Family-friendly experiences.
+- Offbeat destinations.
+
+### Destination detail pages
+
+Each destination should support:
+
+- Destination name and localized descriptions.
+- High-quality image gallery.
+- Videos and 360-degree media where available.
+- Historical background.
+- Cultural significance.
+- Best time to visit.
+- Entry fee information.
+- Timings.
+- Estimated visit duration.
+- Location and coordinates.
+- How to reach.
+- Transport options.
+- Accessibility information.
+- Safety information.
+- Nearby attractions.
+- Nearby hotels and restaurants.
+- Local guides.
+- Traveler reviews and ratings.
+- Weather information.
+- Expected crowd information where reliable data exists.
+- Map and route directions.
+- Save to wishlist.
+- Add to trip.
+- Share destination.
+- Similar destination suggestions.
+
+All factual information, including entry fees, timings, opening schedules, and contact information, must be sourced from reliable official or authoritative sources.
+
+Record source URLs and last-verified timestamps. Never fabricate prices, timings, distances, availability, or official contact information. Use "Information unavailable—please verify before visiting" when reliable information cannot be established.
+
+### Search and filters
+
+Implement advanced search with:
+
+- Destination name.
+- Category.
+- Budget.
+- Season.
+- Travel duration.
+- Distance.
+- Rating.
+- Accessibility.
+- Family-friendly.
+- Adventure level.
+- Wildlife experiences.
+- Hidden gems.
+- Location-based search.
+
+Include sorting, pagination, search suggestions, and a useful no-results experience.
+
+---
+
+# 6. AI TRIP PLANNER — MAJOR FEATURE
+
+Build a fully functional AI-powered trip planner called:
+
+## MP Smart Trip Planner
+
+This must be a central feature, not just a chatbot that writes a list of places.
+
+The AI should generate realistic, personalized, editable, map-based, day-wise Madhya Pradesh travel plans.
+
+### Trip planning input
+
+Allow users to provide:
+
+- Starting city.
+- Destination or preferred travel region.
+- Travel start date.
+- Travel end date.
+- Number of days.
+- Number of travelers.
+- Adults and children.
+- Total budget in INR.
+- Budget per person.
+- Travel style.
+- Preferred interests.
+- Accommodation preference.
+- Transportation preference.
+- Group type.
+- Activity intensity.
+- Preferred meal type.
+- Accessibility requirements.
+- Must-visit attractions.
+- Places to avoid.
+- Preferred languages.
+
+### Travel styles
+
+- Luxury.
+- Premium.
+- Budget.
+- Backpacker.
+- Family.
+- Romantic.
+- Adventure.
+- Spiritual.
+- Wildlife.
+- Heritage.
+- Slow travel.
+- Photography.
+- Food exploration.
+- Senior-friendly.
+
+### AI itinerary generation
+
+Generate a structured itinerary with:
+
+**For every day:**
+
+- Day title and theme.
+- Morning activities.
+- Afternoon activities.
+- Evening activities.
+- Recommended attractions.
+- Suggested departure and arrival times.
+- Estimated visiting duration.
+- Travel distance between locations.
+- Estimated travel time.
+- Suggested restaurants.
+- Accommodation suggestions.
+- Estimated activity costs.
+- Food costs.
+- Transport costs.
+- Total daily expenditure.
+- Practical travel notes.
+- Safety considerations.
+
+### Smart route optimization
+
+The planner must:
+
+- Group nearby destinations.
+- Avoid unnecessary backtracking.
+- Consider actual road distances when route data is available.
+- Account for opening hours.
+- Consider seasonal access and weather.
+- Avoid unrealistic travel schedules.
+- Allow reasonable meal breaks and rest periods.
+- Consider family and senior-citizen requirements.
+- Suggest alternate destinations when a location is unavailable.
+- Include route maps with connected day-wise stops.
+
+Do not confuse straight-line distances with road distances.
+
+### Budget intelligence
+
+Calculate estimated budgets for:
+
+- Accommodation.
+- Transportation.
+- Fuel where applicable.
+- Food.
+- Entry fees.
+- Safari or activity fees.
+- Local guides.
+- Miscellaneous expenses.
+
+Show:
+
+- Per-person cost.
+- Group cost.
+- Daily expenditure.
+- Total estimated expenditure.
+- Remaining budget.
+
+Clearly distinguish estimated costs from verified live prices.
+
+### Editable itinerary builder
+
+Create a beautiful visual trip editor.
+
+Users should be able to:
+
+- Add destinations.
+- Remove destinations.
+- Reorder stops using drag and drop.
+- Change dates and times.
+- Replace activities.
+- Add personal notes.
+- Edit the budget.
+- Add hotel and restaurant selections.
+- Duplicate a day.
+- Regenerate an individual day using AI.
+- Regenerate the complete trip.
+- Lock selected destinations so AI cannot remove them.
+
+Automatically recalculate estimated costs and route information after meaningful changes.
+
+### Trip outputs
+
+Allow users to:
+
+- Save a trip.
+- Share a trip through a unique link.
+- Invite collaborators.
+- Collaborate with friends.
+- Download a beautiful PDF itinerary.
+- Export calendar events.
+- Print the trip.
+- Download an offline travel pack.
+- View the itinerary on a map.
+- View a complete expense breakdown.
+
+### Example AI planning request
+
+"I have ₹25,000 for 5 days. I am starting from Bhopal with my family. I want to visit Ujjain, Omkareshwar, and Maheshwar. I prefer comfortable hotels, authentic vegetarian food, and a relaxed travel schedule."
+
+The planner must turn this request into a complete, geographically sensible, budget-aware trip.
+
+### AI planning safety and accuracy
+
+AI must use real destination data from the database and available route/weather providers.
+
+It must not invent:
+
+- Hotel availability.
+- Safari permits.
+- Ticket availability.
+- Entry fees.
+- Travel times.
+- Events.
+- Road closures.
+
+When live information is unavailable, label estimates and request that users verify time-sensitive details.
+
+---
+
+# 7. PERSONALIZATION & MACHINE-LEARNING RECOMMENDATIONS
+
+Build a real hybrid recommendation engine.
+
+### Onboarding quiz
+
+Capture:
+
+- Travel interests.
+- Budget.
+- Preferred travel style.
+- Favorite destinations.
+- Group type.
+- Preferred season.
+- Travel frequency.
+- Activity preferences.
+
+### Recommendation algorithms
+
+Implement:
+
+1. Content-based filtering.
+2. Collaborative filtering.
+3. TF-IDF or sentence embeddings.
+4. User-item interaction scoring.
+5. Popularity-based recommendations.
+6. Cold-start fallback.
+7. Hybrid recommendation ranking.
+
+Capture user interactions:
+
+- Destination views.
+- Searches.
+- Likes.
+- Saves.
+- Ratings.
+- Reviews.
+- Trip additions.
+- Itinerary bookings.
+- Completed visits.
+
+### Recommendation sections
+
+- Recommended for You.
+- Because You Liked This.
+- Trending in Madhya Pradesh.
+- Hidden Gems.
+- Near You.
+- Perfect Weekend Getaways.
+- Best for Your Budget.
+- Seasonal Experiences.
+
+Build actual model training and evaluation pipelines.
+
+Include:
+
+- Synthetic interaction data generator for development and testing.
+- Scheduled retraining.
+- Model version tracking.
+- Precision@K evaluation.
+- Recommendation feedback analytics.
+- Cold-start testing.
+
+Provide `/recommend` and `/similar/:placeId` endpoints.
+
+Do not present manually hardcoded recommendations as machine-learning results.
+
+---
+
+# 8. AI CHATBOT — MP MITRA
+
+Build a floating intelligent tourism assistant available throughout the application.
+
+**Name:** MP Mitra  
+**Tagline:** Your Personal Madhya Pradesh Travel Companion.
+
+### Chatbot capabilities
+
+- English, Hindi, and Hinglish conversations.
+- Streaming responses.
+- Voice input through browser speech recognition where supported.
+- Text-to-speech responses.
+- Persistent conversation history for authenticated users.
+- Guest conversation support with appropriate session controls.
+- Access to user preferences.
+- Personalized travel advice.
+- Destination discovery.
+- Budget suggestions.
+- Trip planning.
+- Travel safety guidance.
+- Local food recommendations.
+- Cultural information.
+- Festival information.
+- Weather assistance.
+
+### RAG architecture
+
+Use the actual MP Explore database as the knowledge source.
+
+Implement:
+
+- Document ingestion.
+- Text chunking.
+- Embedding generation.
+- Vector search with FAISS.
+- Relevant context retrieval.
+- Claude API responses.
+- Citations linking to actual destination pages.
+- Conversation memory with appropriate privacy controls.
+
+The chatbot must not invent tourism facts. It should clearly communicate uncertainty when information is unavailable.
+
+### Tool calling
+
+Implement functional tools:
+
+- `create_itinerary`
+- `get_weather`
+- `find_nearby`
+- `check_event_dates`
+- `search_destinations`
+- `get_destination_details`
+- `estimate_trip_budget`
+- `save_to_trip`
+- `find_emergency_services`
+
+Protect user-specific operations with authentication and authorization.
+
+Add guardrails for off-topic requests, sensitive data, unsafe recommendations, and unverified claims.
+
+---
+
+# 9. INTERACTIVE MAP & GEOLOCATION
+
+Build a beautiful interactive Madhya Pradesh tourism map.
+
+### Features
+
+- OpenStreetMap integration.
+- Destination markers.
+- Marker clustering.
+- Category-based map filters.
+- Search near a location.
+- Current-location discovery with browser permission.
+- Nearby attractions.
+- Hotels and restaurants.
+- Hospitals.
+- Police stations.
+- Pharmacies.
+- Emergency services.
+- Route directions.
+- Travel distance.
+- Estimated travel time.
+- Day-wise trip routes.
+- Saved locations.
+
+Include a beautiful map/list split layout.
+
+Map data should come from the real database and geospatial services.
+
+Use PostGIS for proximity queries.
+
+Make the routing provider configurable. Do not depend on an uncontracted public demo service for production-critical routing.
+
+---
+
+# 10. EMERGENCY & TRAVEL SAFETY SUITE
+
+Create a dedicated safety system accessible throughout the platform.
+
+### Persistent SOS button
+
+Provide a visible, accessible SOS control.
+
+On activation:
+
+1. Explain what information will be shared.
+2. Obtain the necessary user consent.
+3. Obtain current location when permission is available.
+4. Prepare a location-sharing message.
+5. Notify configured emergency contacts through supported integrations.
+6. Display the nearest available emergency services.
+7. Provide direct calling actions.
+
+Support:
+
+- Emergency SMS provider integration.
+- WhatsApp sharing links.
+- Email alerts.
+- Live location sharing during a trip.
+- Saved emergency contacts.
+
+Do not claim that an SMS, push notification, or email was sent unless the provider confirms it. Provide transparent fallback options when a provider is not configured or GPS permission is denied.
+
+### Emergency directory
+
+Include verified information for:
+
+- 112 — All-in-one emergency response.
+- 108 — Ambulance service, subject to regional verification.
+- Police.
+- Tourist helpline 1363, subject to current official verification.
+- Forest and wildlife emergency contacts where available.
+- Nearby hospitals.
+- Pharmacies.
+- Police stations.
+
+### Additional safety features
+
+- Offline emergency information.
+- Destination-specific safety tips.
+- Women traveler safety information.
+- Basic first-aid guide.
+- Weather advisories.
+- Road closure alerts when reliable data is available.
+- Lost-and-found submission form.
+- Incident reporting.
+- Incident status tracking.
+- Admin moderation.
+
+Use appropriate verification and disclaimers for emergency contact information. The application must never imply that it replaces official emergency services.
+
+---
+
+# 11. ACCOMMODATION, BOOKINGS & PAYMENTS
+
+Build a booking system for:
+
+- Hotels.
+- Homestays.
+- Local guides.
+- Safari experiences.
+- Tourism activities.
+- Tickets.
+- Cultural experiences.
+
+### Booking features
+
+- Search and filters.
+- Availability calendar.
+- Guest details.
+- Price breakdown.
+- Booking confirmation.
+- Cancellation rules.
+- Booking history.
+- Downloadable ticket.
+- QR code.
+- Email confirmation.
+- Booking status.
+- Vendor management.
+
+### Payments
+
+Integrate Razorpay in test mode.
+
+Implement:
+
+- Order creation on the server.
+- Payment verification.
+- Webhook verification.
+- Idempotency.
+- Payment status tracking.
+- Refund workflow foundation.
+
+Never trust client-side payment status.
+
+Where real inventory or provider integrations are unavailable, create a vendor-managed availability system. Do not invent live inventory or claim a booking is confirmed without a successful server-side confirmation.
+
+---
+
+# 12. ADDITIONAL PREMIUM FEATURES
+
+Go beyond ordinary tourism portals.
+
+### A. My Trips
+
+- Personal travel dashboard.
+- Upcoming trips.
+- Past trips.
+- Saved itineraries.
+- Wishlist.
+- Travel notes.
+- Expense tracker.
+- Shared trips.
+- Collaborative planning.
+- Trip checklist.
+- Packing checklist.
+- Downloadable travel documents.
+
+### B. Events and festivals
+
+Create an events calendar featuring relevant festivals and cultural events, including:
+
+- Khajuraho Dance Festival.
+- Tansen Samaroh.
+- Lokrang Festival.
+- Ujjain Simhastha when officially scheduled.
+- Local fairs.
+- Tribal festivals.
+- Cultural exhibitions.
+
+Include dates, venue, event descriptions, reminders, and calendar integration.
+
+Use verified dates and clearly distinguish confirmed dates from tentative schedules.
+
+### C. Food and culture guide
+
+Build a dedicated section for:
+
+- Poha and Jalebi.
+- Indori street food.
+- Bhopali cuisine.
+- Dal Bafla.
+- Local sweets.
+- Traditional vegetarian food.
+- Regional specialties.
+- Authentic local restaurants.
+- Food trails.
+
+### D. Handicrafts and shopping
+
+Showcase:
+
+- Chanderi textiles.
+- Maheshwari sarees.
+- Gond art.
+- Tribal handicrafts.
+- Local craft workshops.
+- Artisan stories.
+- Authentic shopping locations.
+
+### E. Audio and immersive experiences
+
+- Destination audio guides.
+- Local cultural stories.
+- Language-specific audio narration.
+- Virtual destination galleries.
+- 360-degree experiences where media is available.
+- QR-based heritage information.
+- Optional AR-ready architecture for future expansion.
+
+### F. Sustainable tourism
+
+- Responsible wildlife tourism.
+- Plastic-free travel suggestions.
+- Local artisan support.
+- Community-based tourism.
+- Eco-friendly accommodation.
+- Conservation awareness.
+- Sustainable travel badges.
+
+### G. Gamification
+
+- Digital traveler passport.
+- Destination check-ins.
+- Achievement badges.
+- Heritage explorer badge.
+- Wildlife explorer badge.
+- Festival explorer badge.
+- Visited destinations.
+- Personal travel statistics.
+
+Never grant a real-world visit badge based solely on a page view.
+
+### H. Other features
+
+- Travel glossary.
+- Useful local Hindi phrases.
+- Currency information.
+- Weather widget.
+- Newsletter.
+- Travel blog.
+- User stories.
+- Photo reviews.
+- Notification center.
+- Push notifications.
+- Contact and feedback forms.
+
+---
+
+# 13. ADMIN & VENDOR DASHBOARDS
+
+Build a complete role-based administration system.
+
+### Roles
+
+- Guest.
+- Registered user.
+- Vendor.
+- Content editor.
+- Moderator.
+- Administrator.
+- Super administrator.
+
+### Admin dashboard
+
+Include:
+
+- User management.
+- Destination management.
+- Categories.
+- Media management.
+- Reviews.
+- Bookings.
+- Hotels.
+- Events.
+- Emergency services.
+- Incident moderation.
+- Newsletter subscribers.
+- Vendor management.
+- CMS management.
+- AI usage monitoring.
+- Recommendation analytics.
+- Payment reporting.
+- Audit logs.
+
+### Analytics
+
+Display:
+
+- Active users.
+- New registrations.
+- Popular destinations.
+- Searches.
+- Destination engagement.
+- Trips generated.
+- Booking conversions.
+- Revenue.
+- Review activity.
+- Language distribution.
+- AI assistant usage.
+
+### Vendor dashboard
+
+Allow authorized vendors to:
+
+- Manage accommodation or activity listings.
+- Update rates.
+- Update availability.
+- Manage reservations.
+- View customer enquiries.
+- View booking performance.
+- Manage listing images.
+
+Protect every admin and vendor endpoint with server-side authorization.
+
+---
+
+# 14. DATABASE DESIGN
+
+Use Prisma ORM with PostgreSQL and PostGIS.
+
+Design a complete, normalized and indexed schema.
+
+At minimum, include:
+
+- User.
+- UserProfile.
+- Role.
+- Permission.
+- Category.
+- Place.
+- PlaceTranslation.
+- Media.
+- Review.
+- ReviewVote.
+- Interaction.
+- Trip.
+- TripCollaborator.
+- Itinerary.
+- ItineraryStop.
+- Wishlist.
+- Hotel.
+- HotelAvailability.
+- Booking.
+- Payment.
+- Event.
+- EventTranslation.
+- EmergencyContact.
+- EmergencyService.
+- Incident.
+- Notification.
+- NewsletterSubscriber.
+- BlogPost.
+- Vendor.
+- Embedding.
+- Conversation.
+- Message.
+- SavedPreference.
+- AuditLog.
+
+Add appropriate:
+
+- Foreign keys.
+- Unique constraints.
+- Indexes.
+- PostGIS GIST indexes.
+- Created and updated timestamps.
+- Soft deletion where appropriate.
+- Appropriate relation deletion policies.
+- Data ownership and tenant boundaries where relevant.
+
+Create a Mermaid ER diagram.
+
+Include migrations, seed scripts, and database documentation.
+
+Seed at least 100 real destinations through maintainable, repeatable scripts. Include source metadata and verification timestamps. Do not generate fake real-world business listings, prices, event dates, or contact details.
+
+---
+
+# 15. API ARCHITECTURE
+
+Implement a versioned REST API.
+
+Use `/api/v1` as the API prefix.
+
+Include functional route groups for:
+
+- Authentication.
+- Users.
+- Profiles.
+- Preferences.
+- Destinations.
+- Categories.
+- Search.
+- Maps.
+- Recommendations.
+- Trips.
+- Itineraries.
+- AI chat.
+- Weather.
+- Events.
+- Hotels.
+- Bookings.
+- Payments.
+- Reviews.
+- Emergency.
+- Notifications.
+- Vendor management.
+- Admin.
+- CMS.
+
+### Backend quality requirements
+
+- Zod validation.
+- Centralized error handling.
+- Consistent API response format.
+- Pagination.
+- Sorting.
+- Filtering.
+- Redis caching.
+- Rate limiting.
+- Authentication middleware.
+- Role-based authorization.
+- Request logging.
+- API versioning.
+- Swagger documentation.
+- Health checks.
+- Graceful service failures.
+
+Create OpenAPI documentation for every implemented endpoint.
+
+---
+
+# 16. SECURITY, PRIVACY & PERFORMANCE
+
+Follow secure development practices.
+
+Implement:
+
+- Argon2 password hashing.
+- Secure JWT handling.
+- Refresh-token rotation.
+- Token revocation.
+- Email verification.
+- Password reset.
+- Google OAuth.
+- Login throttling.
+- CSRF protection where applicable.
+- Secure cookie settings.
+- XSS protection.
+- SQL injection protection through safe ORM use.
+- Server-side validation.
+- File upload validation.
+- Image size and MIME restrictions.
+- Secrets through environment variables.
+- Least-privilege authorization.
+- Audit logging.
+- Data deletion and export workflows.
+- Consent for geolocation and emergency sharing.
+- Privacy-conscious analytics.
+
+### Performance
+
+Target:
+
+- Fast initial page load.
+- Optimized images.
+- Lazy-loaded galleries.
+- Server-rendered SEO pages.
+- Cached destination data.
+- Optimized database queries.
+- Responsive interactions.
+- Minimal layout shift.
+- Efficient API responses.
+
+Use Lighthouse and accessibility testing to identify and resolve problems.
+
+### Accessibility
+
+Aim for WCAG 2.2 AA.
+
+Ensure:
+
+- Keyboard navigation.
+- Screen-reader support.
+- Accessible form labels.
+- Strong color contrast.
+- Focus indicators.
+- Proper semantic HTML.
+- Accessible map alternatives.
+- Reduced-motion support.
+
+---
+
+# 17. SEO, PWA & OFFLINE SUPPORT
+
+### SEO
+
+Implement:
+
+- SSR and metadata.
+- Dynamic metadata for destinations.
+- Sitemap.
+- Robots.txt.
+- Open Graph.
+- Twitter cards.
+- Canonical URLs.
+- Hreflang.
+- Structured data for eligible tourism content.
+- Breadcrumbs.
+- Human-readable URLs.
+
+### PWA
+
+Implement:
+
+- Installable application.
+- Web app manifest.
+- Appropriate service worker.
+- Offline emergency directory.
+- Offline saved itineraries.
+- Offline destination essentials.
+- Cached application shell.
+- Clear offline and synchronization status.
+- Push notification integration.
+
+Respect storage constraints and provide a way to manage downloaded offline content.
+
+---
+
+# 18. REPOSITORY STRUCTURE
+
+Use a monorepo architecture with pnpm workspaces and a clear separation of responsibilities.
+
+Suggested structure:
+
+```text
+mp-explore/
+│
+├── apps/
+│   ├── web/
+│   │   ├── app/
+│   │   ├── components/
+│   │   ├── features/
+│   │   ├── hooks/
+│   │   ├── lib/
+│   │   ├── messages/
+│   │   ├── providers/
+│   │   ├── stores/
+│   │   ├── styles/
+│   │   ├── public/
+│   │   └── tests/
+│   │
+│   ├── api/
+│   │   ├── src/
+│   │   │   ├── modules/
+│   │   │   ├── middleware/
+│   │   │   ├── config/
+│   │   │   ├── common/
+│   │   │   ├── services/
+│   │   │   └── documentation/
+│   │   └── tests/
+│   │
+│   └── ml-service/
+│       ├── app/
+│       ├── models/
+│       ├── data/
+│       ├── training/
+│       ├── evaluation/
+│       └── tests/
+│
+├── packages/
+│   ├── ui/
+│   ├── types/
+│   ├── validation/
+│   ├── config/
+│   └── shared/
+│
+├── prisma/
+│   ├── schema.prisma
+│   ├── migrations/
+│   └── seed/
+│
+├── infrastructure/
+│   ├── docker/
+│   ├── nginx/
+│   └── scripts/
+│
+├── docs/
+│   ├── architecture.md
+│   ├── api.md
+│   ├── database.md
+│   ├── security.md
+│   └── deployment.md
+│
+├── evaluation/
+├── .github/workflows/
+├── docker-compose.yml
+├── .env.example
+├── pnpm-workspace.yaml
+├── package.json
+├── README.md
+└── .gitignore
+```
+
+Adjust the structure where necessary, but preserve clear boundaries between applications and shared packages.
+
+---
+
+# 19. TESTING & QUALITY ASSURANCE
+
+Use:
+
+- Vitest for unit testing.
+- API integration tests.
+- Playwright for important end-to-end user flows.
+- Prisma/database integration tests.
+- ML evaluation tests.
+- API contract validation.
+- Accessibility checks.
+- ESLint.
+- Prettier.
+- TypeScript strict mode.
+
+Test essential flows such as:
+
+1. User registration.
+2. Email verification.
+3. Login and logout.
+4. Refresh-token handling.
+5. Destination search.
+6. Destination detail navigation.
+7. Wishlist.
+8. AI trip generation.
+9. Itinerary editing.
+10. Trip saving and sharing.
+11. Recommendation generation.
+12. Chatbot interactions.
+13. Emergency contact workflows.
+14. Booking creation.
+15. Test payment verification.
+16. Admin authorization.
+
+Add CI checks for installation, linting, type checking, tests, build, and migration validation.
+
+---
+
+# 20. DOCKER, ENVIRONMENT & DEPLOYMENT
+
+Provide:
+
+- Dockerfiles.
+- Docker Compose configuration.
+- PostgreSQL with PostGIS.
+- Redis.
+- Web container.
+- API container.
+- ML service container.
+- Health checks.
+- Service dependencies.
+- Persistent database volumes.
+- Environment variable configuration.
+- Database migrations.
+- Seed scripts.
+
+Include `.env.example` containing every required environment variable with descriptions, but no real secrets.
+
+Document deployment options for:
+
+- Vercel for the frontend.
+- Render, Railway, or AWS for backend services.
+- Managed PostgreSQL.
+- Managed Redis.
+- Cloudinary.
+- Anthropic.
+- Razorpay.
+- Resend.
+- Firebase.
+
+Include a clear production deployment guide, backup strategy, monitoring recommendations, and recovery instructions.
+
+---
+
+# 21. DEVELOPMENT PHASES — COMPLETE EACH PHASE BEFORE MOVING ON
+
+This is a large product. Implement it incrementally and reliably.
+
+Do not attempt to generate the entire platform in a single code dump.
+
+Every phase must contain complete, coherent, runnable functionality.
+
+**Never move to the next phase while the current phase has unresolved build errors, broken migrations, missing required implementation, or failing acceptance tests.**
+
+## PHASE 1 — FOUNDATION, DESIGN SYSTEM, DATABASE & AUTHENTICATION
+
+Implement:
+
+- Monorepo setup.
+- Next.js application.
+- Express TypeScript API.
+- PostgreSQL + PostGIS.
+- Redis.
+- Prisma schema.
+- Database migrations.
+- Authentication.
+- Registration.
+- Login.
+- Logout.
+- Refresh-token rotation.
+- Password reset.
+- Email verification foundation.
+- Google OAuth integration.
+- RBAC.
+- Environment configuration.
+- Docker Compose.
+- Global design system.
+- Responsive navigation.
+- Homepage foundation.
+- Login and registration screens.
+- Light and dark mode.
+- API documentation foundation.
+- Unit and integration tests.
+
+### Phase 1 deliverables
+
+- Complete project structure.
+- Working development environment.
+- All required configuration files.
+- Full initial Prisma schema.
+- ER diagram.
+- Working authentication.
+- Beautiful reusable UI components.
+- Docker setup.
+- `.env.example`.
+- README.
+- Setup and testing commands.
+- Phase 1 acceptance test report.
+
+## PHASE 2 — DESTINATIONS, SEARCH, MAP & CONTENT
+
+Implement:
+
+- 100+ real MP destination seed data.
+- Destination categories.
+- Destination detail pages.
+- Galleries.
+- Search.
+- Advanced filters.
+- Pagination.
+- Interactive map.
+- Location-based search.
+- Nearby attractions.
+- Route integration.
+- Destination reviews.
+- Local food and culture.
+- Events foundation.
+
+## PHASE 3 — ML RECOMMENDATIONS & PERSONALIZATION
+
+Implement:
+
+- Onboarding quiz.
+- Interaction tracking.
+- Embedding pipeline.
+- Content-based recommendations.
+- Collaborative filtering.
+- Hybrid recommendation engine.
+- Cold-start fallback.
+- Similar-place endpoint.
+- Model retraining.
+- Evaluation notebook.
+- Precision@K report.
+- Personalized homepage sections.
+
+## PHASE 4 — MP MITRA & AI SMART TRIP PLANNER
+
+Implement:
+
+- Anthropic integration.
+- Streaming chatbot.
+- RAG pipeline.
+- FAISS vector search.
+- Multilingual conversations.
+- Voice input and speech output.
+- User preference memory.
+- Tool calling.
+- AI Smart Trip Planner.
+- Day-wise itinerary generation.
+- Route-aware planning.
+- Budget estimation.
+- Editable drag-and-drop trip builder.
+- Map integration.
+- Itinerary PDF export.
+- Trip saving and sharing.
+- Planner tests.
+
+## PHASE 5 — EMERGENCY & SAFETY
+
+Implement:
+
+- Persistent SOS.
+- Geolocation.
+- Emergency contacts.
+- SMS/email/WhatsApp integrations.
+- Nearby hospitals.
+- Police stations.
+- Pharmacies.
+- Tourist support directory.
+- Emergency map.
+- Offline emergency guide.
+- First-aid content.
+- Safety advice.
+- Incident reporting.
+- Admin moderation.
+- Notifications.
+
+## PHASE 6 — BOOKINGS, PAYMENTS, REVIEWS & EVENTS
+
+Implement:
+
+- Hotel listings.
+- Vendor availability.
+- Booking engine.
+- Activity and guide bookings.
+- Razorpay test integration.
+- Payment verification.
+- QR tickets.
+- Confirmation emails.
+- Reviews and moderation.
+- Events calendar.
+- Reminders.
+- My Trips.
+- Wishlist.
+- Trip sharing.
+- Expense tracking.
+
+## PHASE 7 — ADMIN, PWA, SEO & PRODUCTION READINESS
+
+Implement:
+
+- Admin dashboard.
+- Vendor dashboard.
+- Analytics.
+- CMS.
+- Blog.
+- Newsletter.
+- Gamification.
+- Complete PWA.
+- Offline support.
+- Multilingual SEO.
+- Structured data.
+- Accessibility audit.
+- Performance optimization.
+- Full regression tests.
+- CI/CD pipeline.
+- Deployment documentation.
+- Production-readiness assessment.
+
+---
+
+# 22. ENGINEERING RULES — NON-NEGOTIABLE
+
+Follow these rules throughout development:
+
+1. Write complete, runnable code. Do not provide pseudocode in place of implementation.
+2. Never leave TODOs, placeholder functions, empty API handlers, fake integrations, or non-functional buttons in a completed phase.
+3. Never claim that an integration works until it has been implemented and tested.
+4. Do not hardcode API keys, passwords, or secrets.
+5. Use a real database for persistent application data.
+6. Use migrations and repeatable seed scripts.
+7. Keep frontend, backend, and ML responsibilities separated.
+8. Validate data on the server, not only in the UI.
+9. Handle loading, success, empty, and error states on every significant screen.
+10. Make layouts responsive from the beginning.
+11. Use reusable components and clean TypeScript types.
+12. Add comments for complex business logic, not for obvious code.
+13. Keep all important functionality accessible.
+14. Never fabricate tourism information or live availability.
+15. Provide meaningful logging and error messages.
+16. Protect all private APIs with appropriate authorization.
+17. Do not use fake ML recommendations or pretend AI responses in the production application.
+18. If a provider API key is unavailable, implement a clearly labeled configuration state and a safe fallback. Never pretend that a live third-party integration succeeded.
+19. Automated tests may use fixtures and mocks, but actual application features must use their real service implementations.
+20. Do not silently replace requested technologies with unrelated alternatives.
+
+### External integration policy
+
+Some services require API credentials, verified domains, approved accounts, or billing setup.
+
+Implement the complete integration architecture and document the required configuration. Distinguish clearly between:
+
+- Implemented and tested.
+- Implemented but awaiting credentials.
+- Sandbox/test mode.
+- Not yet implemented.
+
+Never report a feature as production-ready merely because its UI exists.
+
+---
+
+# 23. PHASE COMPLETION REPORT
+
+At the end of every phase, provide:
+
+### 1. What was completed
+A clear list of implemented functionality.
+
+### 2. Files created and modified
+Show the important project files and explain their responsibilities.
+
+### 3. Database changes
+Show migrations, models, relations, and seed data added.
+
+### 4. How to run
+Provide exact commands to install dependencies, start Docker services, migrate the database, seed data, and run the application.
+
+### 5. How to test
+Provide exact test commands and manual testing steps.
+
+### 6. Test results
+Report the actual results of:
+
+- Build.
+- Type checking.
+- Linting.
+- Unit tests.
+- Integration tests.
+- Relevant end-to-end tests.
+
+Never invent successful test results.
+
+### 7. Configuration required
+List the external API keys or accounts needed for the completed features.
+
+### 8. Known limitations
+Clearly identify what depends on external services, credentials, verified data, or infrastructure.
+
+Only move to the next phase when the current phase meets its acceptance criteria.
+
+---
+
+# 24. START NOW — PHASE 1
+
+Start by doing the following:
+
+**Step 1:** Review the entire specification and identify critical architecture decisions.
+
+**Step 2:** Present the proposed architecture, core dependencies, and complete monorepo folder structure.
+
+**Step 3:** Ask me only the essential questions that could materially affect architecture, security, cost, business rules, or external integrations. Do not ask me questions whose answers can safely use sensible defaults.
+
+**Step 4:** For unresolved non-critical choices, state your assumptions and use sensible development defaults. Keep provider integrations configurable so that they can be changed without rewriting the application.
+
+**Step 5:** Begin Phase 1 immediately after essential decisions are resolved.
+
+**Step 6:** Create every required configuration file and implement the complete Phase 1 functionality.
+
+**Step 7:** Run the build, type checks, migrations, and tests. Fix discovered issues rather than merely describing them.
+
+**Step 8:** Give me exact instructions to run and test Phase 1 locally.
+
+Do not start Phase 2 until Phase 1 has been completed and verified.
+
+---
+
+# FINAL PRODUCT QUALITY EXPECTATION
+
+The final MP Explore platform should feel like a premium, intelligent, multilingual digital tourism ecosystem for Madhya Pradesh.
+
+The experience should make visitors feel:
+
+- "This is the most beautiful way to discover Madhya Pradesh."
+- "This AI understands exactly the kind of trip I want."
+- "I can plan my complete journey without using multiple applications."
+- "I can explore confidently because essential safety information is accessible."
+- "The platform feels luxurious, modern, trustworthy, and effortless."
+
+**The most important priorities are:**
+
+1. Exceptional visual design and UI/UX.
+2. A genuinely useful AI Trip Planner.
+3. Reliable destination information.
+4. Personalization and working AI functionality.
+5. Multilingual accessibility.
+6. Real booking and travel-planning workflows.
+7. Traveler safety.
+8. Clean, secure, maintainable engineering.
+
+Build MP Explore as a real product that can grow into one of India's leading state tourism platforms—not merely as a portfolio project or visual prototype.

@@ -1,0 +1,10 @@
+{
+  "name": "MP Explore — The Heart of Incredible India",
+  "short_name": "MP Explore",
+  "description": "AI-powered tourism, heritage discovery, interactive mapping, and smart trip planning for Madhya Pradesh, India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F0",
+  "theme_color": "#123C32",
+  "orientation": "portrait-primary"
+}

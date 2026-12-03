@@ -1,0 +1,6 @@
+{
+  "name": "MP Explore — The Heart of Incredible India",
+  "description": "AI-powered tourism, heritage discovery, interactive mapping, and smart trip planning ecosystem for Madhya Pradesh, India.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
